@@ -1,0 +1,74 @@
+[user]
+    name = Ryan Culbertson
+    email = rculbertson@gmail.com
+[core]
+    editor = zed --wait
+    pager = delta
+    autocrlf = input
+    excludesfile = ~/.gitignore_global
+[init]
+    defaultBranch = main
+[pull]
+    rebase = true
+[push]
+    autoSetupRemote = true
+[rebase]
+    autoStash = true
+    autoSquash = true
+    updateRefs = true
+[merge]
+    conflictstyle = zdiff3
+[diff]
+    colorMoved = zebra
+[delta]
+    navigate = true
+    side-by-side = true
+    line-numbers = true
+    syntax-theme = Dracula
+[fetch]
+    prune = true
+[rerere]
+    enabled = true
+[help]
+    autocorrect = prompt
+[log]
+    abbrevCommit = true
+[branch]
+    sort = -committerdate
+[alias]
+    # Status / info
+    st = status
+    lg = log --graph --pretty=format:'%C(magenta)%ad%C(reset)  %C(white)%h%C(reset)  %C(cyan)%<(15,trunc)%an%C(reset)  %C(yellow)%d%C(reset)%s' --date=format:'%Y-%m-%d %H:%M'
+    lga = lg --all
+    last = log -1 HEAD -p
+    # Branching
+    sw = switch
+    swc = switch -c
+    br = branch
+    bra = branch -a
+    # Staging / committing
+    aa = add --all
+    cm = commit -m
+    cma = commit --all -m
+    ca = commit --amend
+    can = commit --amend --no-edit
+    fix = commit --fixup
+    # Push / pull
+    p = push
+    pf = push --force-with-lease
+    pl = pull
+    # Rebase
+    rb = rebase
+    rbi = rebase -i
+    rbc = rebase --continue
+    rba = rebase --abort
+    # Stash
+    sl = stash list
+    sp = stash pop
+    ss = stash push
+    # Undo
+    uncommit = reset HEAD~1 --mixed
+    unstage = restore --staged --
+    discard = restore --
+    # Utility
+    aliases = config --get-regexp alias
