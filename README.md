@@ -17,10 +17,17 @@ My personal dotfiles.
 
 ### Prerequisites
 
-Symlinks are managed with [GNU Stow](https://www.gnu.org/software/stow/).
+Install required tools via Homebrew:
 
 ```bash
+# Symlink manager
 brew install stow
+
+# Shell tools
+brew install starship mise fzf eza bat ripgrep lazygit git-delta
+
+# Zsh plugins
+brew install zsh-autosuggestions zsh-syntax-highlighting zsh-history-substring-search zsh-completions
 ```
 
 ### Apply
