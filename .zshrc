@@ -60,3 +60,9 @@ alias path='echo $PATH | tr ":" "\n"'  # print PATH one entry per line
 
 # Path
 export PATH="$HOME/.local/bin:$PATH"
+
+# Machine-specific config (not in repo)
+[ -f ~/.zshrc.local ] && source ~/.zshrc.local
+
+# Secrets (not in repo)
+[ -f ~/.secrets ] && source ~/.secrets
