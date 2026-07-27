@@ -15,6 +15,7 @@ export HISTSIZE=10000
 export SAVEHIST=10000
 setopt SHARE_HISTORY
 
+
 ## Autocomplete
 FPATH=$(brew --prefix)/share/zsh-completions:$FPATH
 autoload -Uz compinit && compinit
@@ -32,9 +33,9 @@ alias ...='cd ../..'
 alias ....='cd ../../..'
 
 # eza
-alias ls="eza --classify --group-directories-first --color-scale all --hyperlink"
+alias ls="eza --classify=auto --group-directories-first --color-scale all --icons=auto --hyperlink=auto"
 alias lh='ls -d .*'
-alias ll='ls -l'
+alias ll='ls -l --git'
 alias la='ll -a'
 alias lt='ls -T'
 alias tree=lt
